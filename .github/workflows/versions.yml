@@ -4,8 +4,13 @@ on:
   push:
     branches: [ main ]
 
+permissions:
+  contents: read
+
 jobs:
   build:
+    permissions:
+      contents: write # push the version update
     runs-on: ubuntu-latest
     steps:
 
